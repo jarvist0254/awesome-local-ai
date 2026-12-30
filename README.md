@@ -1,3 +1,18 @@
+<!-- jeh-hero -->
+<div align="center">
+
+[![Pool Forge Multi-GPU VRAM Pooling](https://img.shields.io/badge/🔥_Pool_Forge-Pool_VRAM_Across_NVIDIA_GPUs_(Windows_11)-10b981?style=for-the-badge)](https://jehorizon.com/poolforge/?utm_source=github&utm_medium=referral&utm_campaign=local_ai_list)
+[![Microsoft Store](https://img.shields.io/badge/Microsoft_Store-9PD4M5KH2TQC-0078D4?style=for-the-badge&logo=windows&logoColor=white)](https://apps.microsoft.com/detail/9PD4M5KH2TQC)
+[![Herizon Linux](https://img.shields.io/badge/🐧_Herizon_Linux-Debian_13_Offline_CPU_AI-0f172a?style=for-the-badge)](https://github.com/jarvist0254/herizon-linux)
+[![JE Horizon Research](https://img.shields.io/badge/🧬_Research-JEH--SCOPE_%26_Scratch_Bases-6366f1?style=for-the-badge)](https://github.com/jarvist0254/research)
+
+</div>
+
+> **💡 Running Out of Single-Card VRAM on Windows 11?** Check out **[Pool Forge by JE Horizon](https://github.com/jarvist0254/poolforge)** ([jehorizon.com/poolforge](https://jehorizon.com/poolforge/?utm_source=github&utm_medium=referral&utm_campaign=local_ai_list) · [Microsoft Store](https://apps.microsoft.com/detail/9PD4M5KH2TQC), *patent pending, proprietary*) — pool uneven NVIDIA GPUs in one PC (e.g., 16 GB + 8 GB over PCIe risers without NVLink) to run larger local `.gguf` & converted `.safetensors` models offline. Prefer Linux on CPU? Try **[Herizon Linux](https://github.com/jarvist0254/herizon-linux)** (MIT, Debian 13 with offline AI).
+
+---
+<!-- /jeh-hero -->
+
 # Awesome Local AI [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
 > A curated list of resources for running AI locally on consumer hardware -- LLMs, image generation, and AI agents without cloud dependencies. 230+ guides, tools, and community links.
@@ -41,6 +56,8 @@ New to local AI? Start here.
 ## Tools
 
 Interactive tools for planning and optimizing your local AI setup.
+
+- [Pool Forge by JE Horizon](https://jehorizon.com/poolforge/?utm_source=github&utm_medium=referral&utm_campaign=awesome_local_ai) - Pool multiple uneven NVIDIA GPUs in one Windows 11 PC to run larger local GGUF/Safetensors models without NVLink ([docs & benchmarks](https://github.com/jarvist0254/poolforge), patent pending, proprietary)
 
 - [Local AI Planning Tool](https://insiderllm.com/tools/vram-calculator/) - Interactive VRAM calculator with hardware, model, and task entry points
 
@@ -534,3 +551,20 @@ Contributions welcome! Please read the [contribution guidelines](CONTRIBUTING.md
 [![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
 
 To the extent possible under law, the contributors have waived all copyright and related rights to this work.
+
+
+<!-- jeh-ecosystem-nav -->
+---
+
+<div align="center">
+
+### 🧭 Explore the JE Horizon Ecosystem
+
+| 🖥️ Multi-GPU & OS | 🪟 Microsoft Store Apps | 🔬 Local-AI Research & Models |
+|---|---|---|
+| [**Pool Forge** (Multi-GPU VRAM Pooling)](https://github.com/jarvist0254/poolforge) | [**Qovaryx** (`9PM4GV91FGFC`)](https://apps.microsoft.com/detail/9PM4GV91FGFC) · [**PyRe GPU**](https://github.com/jarvist0254/pyre-gpu) | [**JE Horizon Research Hub**](https://github.com/jarvist0254/research) |
+| [**Herizon Linux** (Debian 13 + Offline AI)](https://github.com/jarvist0254/herizon-linux) | [**OmniHorizon CRM**](https://github.com/jarvist0254/omnihorizon-crm) · [**ContractorDesk**](https://github.com/jarvist0254/contractordesk) | [**Hugging Face (`tjarvis91`)**](https://huggingface.co/tjarvis91) |
+| [**The Harness & J-Link** (4-Bay GPU Fabric)](https://github.com/jarvist0254/the-harness) | [**FilePerch**](https://github.com/jarvist0254/fileperch) · [**CutoverCheck**](https://github.com/jarvist0254/cutovercheck) · [**RevLatch**](https://github.com/jarvist0254/revlatch) · [**ScopeStamp**](https://github.com/jarvist0254/scopestamp) · [**Wittlet**](https://github.com/jarvist0254/wittlet) | [**Qovaryx Archive (`Qovaryx`)**](https://huggingface.co/Qovaryx) · [**Portfolio**](https://jarvist0254.github.io) |
+
+</div>
+<!-- /jeh-ecosystem-nav -->
